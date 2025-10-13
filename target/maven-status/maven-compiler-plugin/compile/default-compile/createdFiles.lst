@@ -1,0 +1,5 @@
+com\example\college\repository\CollegeRepository.class
+com\example\college\service\CollegeService.class
+com\example\college\controller\CollegeController.class
+com\example\college\CollegeApplication.class
+com\example\college\model\College.class

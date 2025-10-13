@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Colleges</title>
+</head>
+<body>
+<h2>College List</h2>
+<a th:href="@{/colleges/new}">Add College</a>
+<table border="1">
+    <tr>
+        <th>ID</th><th>Name</th><th>Address</th><th>City</th><th>State</th><th>Actions</th>
+    </tr>
+    <tr th:each="college : ${colleges}">
+        <td th:text="${college.id}"></td>
+        <td th:text="${college.name}"></td>
+        <td th:text="${college.address}"></td>
+        <td th:text="${college.city}"></td>
+        <td th:text="${college.state}"></td>
+        <td>
+            <a th:href="@{/colleges/edit/{id}(id=${college.id})}">Edit</a> |
+            <a th:href="@{/colleges/delete/{id}(id=${college.id})}">Delete</a>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
